@@ -1,7 +1,7 @@
-## Final Paper can be found at: Statistics Group Paper.pdf
+# Bank Fraud Detection
 This is our group project, using Machine Learning methods to detect bank fraud given a transaction. 
 
-# Bank Fraud Detection
+Final Paper can be found at: Statistics Group Paper.pdf
 
 ## Dataset
 
